@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaRa's | Exclusive Handcrafted Luxury Candles</title>
+  <meta name="description" content="Illuminate luxury with LaRa's handcrafted premium candles. Made with the finest waxes, exquisite fragrances, and timeless elegance.">
+  
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p>Complimentary signature gift wrapping on all orders &bull; Free shipping over $150</p>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="main-header" id="main-header">
+    <div class="header-container">
+      <!-- Mobile Menu Toggle -->
+      <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <!-- Main Navigation Menu -->
+      <nav class="nav-menu" id="nav-menu">
+        <div class="mobile-nav-header">
+          <span class="brand-logo-small">LaRa's</span>
+          <button class="mobile-nav-close" id="mobile-nav-close"><i data-lucide="x"></i></button>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#/" class="nav-link active">Home</a></li>
+          <li><a href="#/shop" class="nav-link">Shop</a></li>
+          <li class="nav-dropdown-trigger">
+            <a href="#/shop" class="nav-link">Collections <i data-lucide="chevron-down" class="dropdown-arrow"></i></a>
+            <ul class="nav-dropdown">
+              <li><a href="#/shop?collection=Signature">Signature Collection</a></li>
+              <li><a href="#/shop?collection=Luxury">Luxury Collection</a></li>
+              <li><a href="#/shop?collection=Seasonal">Seasonal Collection</a></li>
+              <li><a href="#/shop?collection=Festive">Festive Collection</a></li>
+              <li><a href="#/shop?collection=Wellness">Wellness Collection</a></li>
+              <li><a href="#/shop?collection=Limited Edition">Limited Edition</a></li>
+            </ul>
+          </li>
+          <li><a href="#/fragrance" class="nav-link">Fragrance Guide</a></li>
+          <li><a href="#/about" class="nav-link">About</a></li>
+          <li><a href="#/blog" class="nav-link">Blog</a></li>
+          <li><a href="#/contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Brand Logo -->
+      <div class="brand-logo">
+        <a href="#/">LaRa's</a>
+        <span class="brand-sub">LUXURY CANDLES</span>
+      </div>
+
+      <!-- Action Icons -->
+      <div class="header-actions">
+        <button class="action-btn" id="search-toggle-btn" aria-label="Search">
+          <i data-lucide="search"></i>
+        </button>
+        <button class="action-btn" id="wishlist-toggle-btn" aria-label="Wishlist">
+          <i data-lucide="heart"></i>
+          <span class="badge" id="wishlist-badge">0</span>
+        </button>
+        <button class="action-btn" id="cart-toggle-btn" aria-label="Shopping Cart">
+          <i data-lucide="shopping-bag"></i>
+          <span class="badge" id="cart-badge">0</span>
+        </button>
+        <a href="#/account" class="action-btn" id="account-link" aria-label="Account">
+          <i data-lucide="user"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Content Container -->
+  <main class="app-content" id="app-content">
+    <!-- Dynamic views will render here -->
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-brand-section">
+        <h3 class="footer-logo">LaRa's</h3>
+        <p class="footer-tagline">Transforming everyday spaces into extraordinary sensory experiences.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Pinterest"><i data-lucide="chrome"></i></a> <!-- Pinterest substitute in Lucide -->
+          <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links-grid">
+        <div class="footer-links-col">
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="#/shop?collection=Signature">Signature Collection</a></li>
+            <li><a href="#/shop?collection=Luxury">Luxury Collection</a></li>
+            <li><a href="#/shop?collection=Seasonal">Seasonal Collection</a></li>
+            <li><a href="#/shop?collection=Limited Edition">Limited Edition</a></li>
+            <li><a href="#/shop?collection=Wellness">Wellness Collection</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="#/contact">Contact Us</a></li>
+            <li><a href="#/blog">Candle Care Guide</a></li>
+            <li><a href="#/about">Our Brand Story</a></li>
+            <li><a href="#/account">Track My Order</a></li>
+            <li><a href="#/admin">Admin Portal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Polices & Legal</h4>
+          <ul>
+            <li><a href="#" onclick="alert('LaRa\'s Privacy Policy: We value and protect your data.')">Privacy Policy</a></li>
+            <li><a href="#" onclick="alert('LaRa\'s Shipping Policy: Free express shipping on orders over $150. Delivery takes 3-5 business days.')">Shipping Policy</a></li>
+            <li><a href="#" onclick="alert('LaRa\'s Returns & Refund Policy: If you are not completely satisfied, return unused candles within 30 days for a full refund.')">Refund Policy</a></li>
+            <li><a href="#" onclick="alert('LaRa\'s Terms & Conditions apply to all products and services purchased through our online portal.')">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>The Newsletter</h4>
+        <p>Subscribe to receive exclusive access to private sales, new collections, and luxury stories.</p>
+        <form class="newsletter-form" id="footer-newsletter-form">
+          <input type="email" placeholder="Your email address" required aria-label="Email address">
+          <button type="submit" class="newsletter-btn">Subscribe</button>
+        </form>
+        <p class="newsletter-info">By subscribing, you agree to our Privacy Policy.</p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 LaRa's Luxury Candles. All Rights Reserved.</p>
+      <div class="payment-badges">
+        <span>Stripe</span>
+        <span>PayPal</span>
+        <span>Razorpay</span>
+        <span>UPI</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART SIDE DRAWER -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3>Your Selection (<span id="cart-count-title">0</span>)</h3>
+      <button class="close-drawer-btn" id="close-cart-btn"><i data-lucide="x"></i></button>
+    </div>
+    
+    <div class="cart-drawer-content" id="cart-drawer-items">
+      <!-- Cart items injected here -->
+      <div class="empty-cart-message">
+        <i data-lucide="shopping-bag" class="empty-cart-icon"></i>
+        <p>Your selection is currently empty.</p>
+        <a href="#/shop" class="btn btn-primary" id="start-shopping-btn">Explore Collection</a>
+      </div>
+    </div>
+    
+    <div class="cart-drawer-footer" id="cart-drawer-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$0.00</span>
+      </div>
+      <div class="gift-wrap-checkbox">
+        <label class="custom-checkbox">
+          <input type="checkbox" id="cart-gift-wrap">
+          <span class="checkmark"></span>
+          Signature Gift Wrap (+ $5.00)
+        </label>
+      </div>
+      <p class="cart-shipping-notice">Shipping, taxes, and discounts calculated at checkout.</p>
+      <button class="btn btn-block btn-primary" id="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- WISHLIST SIDE DRAWER -->
+  <div class="wishlist-drawer-overlay" id="wishlist-drawer-overlay"></div>
+  <div class="cart-drawer" id="wishlist-drawer">
+    <div class="cart-drawer-header">
+      <h3>Your Wishlist (<span id="wishlist-count-title">0</span>)</h3>
+      <button class="close-drawer-btn" id="close-wishlist-btn"><i data-lucide="x"></i></button>
+    </div>
+    
+    <div class="cart-drawer-content" id="wishlist-drawer-items">
+      <!-- Wishlist items injected here -->
+    </div>
+  </div>
+
+  <!-- SEARCH OVERLAY -->
+  <div class="search-overlay" id="search-overlay">
+    <button class="close-search-btn" id="close-search-btn"><i data-lucide="x"></i></button>
+    <div class="search-container">
+      <form class="search-form" id="search-form">
+        <input type="search" placeholder="Search the collection (fragrance, collection, size...)" id="search-input" autofocus>
+        <button type="submit" class="search-submit-btn"><i data-lucide="search"></i></button>
+      </form>
+      <div class="search-suggestions">
+        <h4>Trending Fragrances</h4>
+        <div class="suggestion-tags">
+          <a href="#/shop?search=vanilla" class="tag">Vanilla</a>
+          <a href="#/shop?search=sandalwood" class="tag">Sandalwood</a>
+          <a href="#/shop?search=lavender" class="tag">Lavender</a>
+          <a href="#/shop?search=amber" class="tag">Amber</a>
+          <a href="#/shop?search=emerald" class="tag">Emerald</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CUSTOM NOTIFICATION POPUP -->
+  <div class="notification-container" id="notification-container"></div>
+
+  <!-- Main JavaScript App -->
+  <script src="app.js"></script>
+</body>
+</html>
